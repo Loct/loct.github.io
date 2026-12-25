@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Kinetic Pulse</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0b0e;
+      --card: #141418;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #34d399;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e4e4e7;
+        --text: #18181b;
+        --muted: #52525b;
+        --accent: #059669;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.875rem;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      margin: 0 0 1.5rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.125rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      padding: 0.1rem 0.35rem;
+      border-radius: 6px;
+      background: rgba(128, 128, 128, 0.15);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Kinetic Pulse</h1>
+    <p class="updated">Last updated: December 25, 2026</p>
+
+    <p>
+      <strong>Kinetic Pulse</strong> is a personal, self-hosted strength training companion app for
+      Garmin Connect IQ watches. This privacy policy explains what data the app accesses, where it is
+      stored, and how you can control or delete it.
+    </p>
+
+    <h2>1. Data Accessed &amp; Processed</h2>
+    <p>During a workout, the Kinetic Pulse watch app accesses and processes:</p>
+    <ul>
+      <li><strong>Workout &amp; Exercise Logs:</strong> workout day identifiers, exercise names, set numbers, set types (working, warm-up, drop set), target and actual weights, repetitions, failure indicators, and timestamps.</li>
+      <li><strong>Session Timing:</strong> workout start time, pause/resume state, set/rest durations, and total session duration.</li>
+      <li><strong>Heart Rate Metrics:</strong> live heart rate (<code>Sensor.SENSOR_HEARTRATE</code>) sampled during an active workout to display current BPM on your watch and compute session average, peak, and periodic (15-second) heart rate samples.</li>
+      <li><strong>User Configuration:</strong> the user-configured backend URL (<code>apiBaseUrl</code>) and athlete profile identifier (<code>userId</code>).</li>
+    </ul>
+
+    <h2>2. How Data Is Stored &amp; Transmitted</h2>
+    <ul>
+      <li><strong>Local-First on Watch:</strong> Workout plans are cached locally in Garmin Connect IQ application storage so you can train offline. All sets and heart rate samples logged during a session are stored locally on the watch until you choose <strong>Save Workout</strong>.</li>
+      <li><strong>Self-Hosted Destination Only:</strong> When you save a workout (or sync queued workouts), data is transmitted over <strong>HTTPS</strong> solely to the self-hosted Kinetic Pulse backend URL you configure in app settings (default: <code>https://fitness.loct.co</code>).</li>
+      <li><strong>No Third-Party Sharing:</strong> Kinetic Pulse does <strong>not</strong> use third-party analytics, advertising SDKs, tracking pixels, or data brokers, and does <strong>not</strong> sell or share your data with third parties.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>Because Kinetic Pulse connects to a self-hosted backend database (SQLite), you retain full ownership and control over your data:</p>
+    <ul>
+      <li><strong>On the Watch:</strong> Discarding an in-progress workout deletes its local draft immediately. Uninstalling the app clears its local storage.</li>
+      <li><strong>On the Server:</strong> You can delete individual saved workout sessions at any time from the <strong>History</strong> tab in the Kinetic Pulse web app, or delete your athlete profile to remove all associated workout and heart rate records.</li>
+    </ul>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><code>Communications</code>: to fetch workout plans and upload completed workouts over HTTPS to your configured Kinetic Pulse server.</li>
+      <li><code>Sensor</code>: to read live heart rate data during workouts.</li>
+    </ul>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>Updates to this privacy policy will be published on this page with an updated effective date.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this privacy policy or your data, contact <a href="mailto:garmin@loct.co">garmin@loct.co</a>.</p>
+
+    <footer>
+      <a href="./">&larr; Kinetic Pulse</a>
+    </footer>
+  </main>
+</body>
+</html>
